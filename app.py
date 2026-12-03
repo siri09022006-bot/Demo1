@@ -9,3 +9,6 @@ data = [
 headers = ["ID", "Name", "Age", "City"]
 
 print(tabulate(data, headers=headers, tablefmt="grid"))
+@app.route('/about')
+def about():
+    return 'Welcome to the About Page!'
